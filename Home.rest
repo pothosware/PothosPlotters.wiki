@@ -29,6 +29,7 @@ The waveform plotter is a multi-channel time-domain display widget.
 * Automatically inferred data type from stream
 * Supports multi-channel heterogeneous stream data types
 * Displays stream labels as markers on the graph
+* Configurable trigger menu 
 * Supports zooming
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/wavemon.png
