@@ -91,3 +91,21 @@ Its useful for debugging symbols, mappers, slicers, and other digital type block
 * Displays stream labels with the associated element
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/logicanalyzer.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Qwt Widgets
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Due to the dependence on Qwt,
+some control and status widgets are available in the plotters toolkit,
+rather than the widgets toolkit.
+The Qwt widgets include:
+
+* A slider for controlling a number, with optional scale axis.
+* A knob for controlling a number with rotation.
+* A thermo for displaying a number, with optional scale axis, configurable colors, and an alarm threshold.
+* A dial for displaying a number in a circle with configurable colors and needle arms.
+
+All QwtWidgets support configurable titles, linear and logarithmic scaling.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/qwtwidgets.png
