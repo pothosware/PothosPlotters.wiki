@@ -12,9 +12,9 @@ The axis and titles for all plotters can be hidden to make a really sleek and sl
 
 * For graphical control widgets, checkout the `widgets toolkit`_.
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`Pothos GUI`: https://github.com/pothosware/pothos-gui/wiki
-.. _`widgets toolkit`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
+.. _`Pothos GUI`: https://github.com/pothosware/PothosFlow/wiki
+.. _`widgets toolkit`: https://github.com/pothosware/PothosWidgets/wiki
 
 .. contents:: Plotters table of contents
 
@@ -32,7 +32,7 @@ The waveform plotter is a multi-channel time-domain display widget.
 * Configurable trigger menu 
 * Supports zooming
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/wavemon.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/wavemon.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Periodogram plotter
@@ -48,7 +48,7 @@ The periodogram plotter is a multi-channel frequency-domain display widget.
 * Supports bin averaging, and minimum and maximum hold channels
 * Supports zooming
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/periodogram.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/periodogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Spectrogram plotter
@@ -62,7 +62,7 @@ The spectrogram plotter is a single-channel frequency-domain display widget.
 * Emits a frequency select signal when a frequency is double-clicked
 * Supports zooming
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/spectrogram.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/spectrogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Constellation plotter
@@ -75,7 +75,7 @@ The spectrogram plotter is a single-channel IQ plotter for complex data.
 * Automatically inferred data type from stream
 * Supports zooming
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/constellation.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/constellation.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Logic analyzer
@@ -90,7 +90,7 @@ Its useful for debugging symbols, mappers, slicers, and other digital type block
 * Supports multi-channel heterogeneous stream data types
 * Displays stream labels with the associated element
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/logicanalyzer.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/logicanalyzer.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Qwt Widgets
@@ -108,4 +108,4 @@ The Qwt widgets include:
 
 All QwtWidgets support configurable titles, linear and logarithmic scaling.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-plotters/images/qwtwidgets.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosPlotters/images/qwtwidgets.png
